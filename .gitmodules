@@ -1,0 +1,6 @@
+[submodule "front"]
+	path = front
+	url = https://github.com/hsn1/back_next_test.git
+[submodule "back"]
+	path = back
+	url = https://github.com/hsn1/back_python_test.git
